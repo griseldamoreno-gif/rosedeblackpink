@@ -1,0 +1,350 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+.navegacion {
+    list-style: none;
+    display: flex;
+   
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+    gap: 10px;
+}
+
+.navegacion > li {
+    position: relative;
+}
+
+.navegacion > li > a {
+   display: block;
+    padding: 10px 20px;
+    background: rgb(241, 233, 204);
+    color: rgb(136, 144, 248);
+    text-decoration: none;
+    white-space: nowrap;
+    font-size: 18px
+
+}
+
+.navegacion > li > a:hover {
+    background-color: #a671ec;
+}
+
+
+.subnavegacion {
+    list-style: none;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: rgb(154, 99, 243);
+    min-width: 180px;
+}
+
+.subnavegacion li a {
+    display: block;
+    padding: 10px 20px;
+    color: rgb(4, 26, 26);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.subnavegacion li a:hover {
+    background: #83f0f8;
+}
+
+/* Mostrar submenú */
+.navegacion li:hover > .subnavegacion {
+    display: block;
+}
+
+/* ----- SUB-SUBMENÚ (3er nivel) ----- */
+
+.subsubnavegacion {
+    list-style: none;
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background: rgb(218, 104, 185);
+    min-width: 160px;
+}
+
+.subsubnavegacion a {
+    display: block;
+    padding: 10px;
+    color: rgb(47, 151, 155);
+}
+
+.subnavegacion li:hover > .subsubnavegacion {
+    display: block;
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    background: #f17ecf;
+    padding: 10px 20px;
+    justify-content: space-between;
+}
+
+.rosi.png {
+    height: 50px;
+    margin-right: 10px;
+}
+
+
+.neon {
+    color: #fcbdd5; /* color principal del neón */
+    font-size: 60px;
+    text-align: center;
+    
+}
+
+.neon-multi {
+    font-size: 60px;
+    text-align: center;
+    color: #fc70b1;
+    
+}
+
+.albums {
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.albums h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.intro {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.albums-container {
+  display: flex;
+  gap: 20px;
+}
+
+.album-card {
+  background-color: #f067f5;
+  border-radius: 15px;
+  padding: 20px;
+  width: 30%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.album-card h3 {
+  margin-bottom: 10px;
+  color: #8d233d;
+}
+
+.album-card p {
+  color: #ce71f3;
+  line-height: 1.5;
+}
+
+.bio {
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.bio h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.bio-intro {
+  margin-bottom: 30px;
+  color: #de9ef7;
+}
+
+.bio-container {
+  display: flex;
+  gap: 20px;
+}
+
+.bio-card {
+  background-color: #f3cede;
+  border-radius: 15px;
+  padding: 20px;
+  width: 30%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.bio-card h3 {
+  margin-bottom: 10px;
+  color: #8d2435;
+}
+
+.bio-card p {
+  color: #ee76ee;
+  line-height: 1.5;
+}
+
+.idol {
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.idol h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.idol-intro {
+  margin-bottom: 30px;
+  color: #e76ff7;
+}
+
+.idol-container {
+  display: flex;
+  gap: 20px;
+}
+
+.idol-card {
+  background-color: #ecc7f5;
+  border-radius: 15px;
+  padding: 20px;
+  width: 30%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.idol-card h3 {
+  margin-bottom: 10px;
+  color: #eb5aae;
+}
+
+.idol-card p {
+  color: #ecabd9;
+  line-height: 1.5;
+}
+
+.debut {
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.debut h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.debut-intro {
+  margin-bottom: 30px;
+  color: #e871f3;
+}
+
+.debut-container {
+  display: flex;
+  gap: 20px;
+}
+
+.debut-card {
+  background-color: #f0b7df;
+  border-radius: 15px;
+  padding: 20px;
+  width: 30%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.debut-card h3 {
+  margin-bottom: 10px;
+  color: #f1b4db;
+}
+
+.debut-card p {
+  color: #ebb1d1;
+  line-height: 1.5;
+}
+.song {
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.song h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.song-intro {
+  margin-bottom: 30px;
+  color: #f56bcc;
+}
+
+.song-container {
+  display: flex;
+  gap: 20px;
+}
+
+.song-card {
+  background-color: #f7c1ef;
+  border-radius: 15px;
+  padding: 20px;
+  width: 30%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.song-card h3 {
+  margin-bottom: 10px;
+  color: #c470fc;
+}
+
+.song-card p {
+  color: #c367f8;
+  line-height: 1.5;
+}
+.imagen-grande {
+  width: 2000px;      /* Tamaño de la imagen */
+  height: auto;     /* Mantiene la proporción */
+  display: block;
+  margin: 0px auto; /* Centrar la imagen */
+}
+
+.bio-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.bio-card {
+  background-color: #f3cede;
+  border-radius: 15px;
+  padding: 20px;
+  width: 30%;
+  text-align: center;
+}
+
+.bio-img {
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  margin-top: 15px;
+  border-radius: 12px;
+}
+
+.bio-intro {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.bio-card {
+  background-color: #f3cede;
+  border-radius: 15px;
+  padding: 20px;
+  width: 30%;
+  text-align: center;
+}
+
+.bio-img {
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  margin-top: 15px;
+  border-radius: 12px;
+}
